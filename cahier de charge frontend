@@ -1,0 +1,114 @@
+Cahier des Charges – Application Gestionnaire de Tâches
+1. Présentation du projet
+
+Nom du projet : TaskManager React
+Type de projet : Application web pour la gestion de tâches personnelles ou professionnelles.
+Technologies : React.js, Tailwind CSS, React Router, Jest + React Testing Library.
+Objectif : Développer une application complète permettant de créer, modifier, supprimer, marquer comme fait/non fait et suivre des tâches, avec persistance des données dans le navigateur et interface optimisée.
+Public cible : Étudiants, professionnels, équipes projet, toute personne souhaitant organiser ses tâches.
+
+2. Objectifs fonctionnels
+
+L’application doit permettre :
+
+Gestion des tâches
+
+Ajouter une tâche : titre, description, priorité, date limite.
+
+Modifier une tâche existante.
+
+Supprimer une tâche.
+
+Marquer une tâche comme faite ou non faite.
+
+Persistance des tâches dans localStorage.
+
+Navigation et interface
+
+Accès rapide à toutes les tâches depuis un dashboard.
+
+Filtrage des tâches par statut ou priorité.
+
+Pages :
+
+Dashboard / Liste des tâches
+
+Ajouter / Modifier tâche
+
+Statistiques / suivi (optionnel mais conseillé)
+
+À propos / Documentation
+
+Optimisation et performance
+
+Découpage en composants : Header, Footer, TaskList, TaskItem, Formulaire.
+
+Optimisation : useCallback, useMemo, React.memo.
+
+Chargement rapide et responsive pour mobiles et desktop.
+
+Tests
+
+Minimum 3 tests unitaires/fonctionnels avec Jest + React Testing Library :
+
+Ajouter une tâche
+
+Supprimer une tâche
+
+Marquer une tâche comme faite
+
+Déploiement
+
+Application déployée en ligne sur Vercel, Netlify ou GitHub Pages.
+
+Documentation incluse dans un README complet.
+
+3. Objectifs non fonctionnels
+
+Sécurité : aucune donnée critique, mais protéger le code et les données locales.
+
+Ergonomie / UX : interface claire, boutons visibles, formulaire simple, workflow rapide.
+
+Responsivité : interface adaptée aux écrans mobiles, tablettes et ordinateurs.
+
+Extensibilité : architecture permettant d’ajouter de nouvelles fonctionnalités (tags, collaboration).
+
+4. Architecture et modules
+
+Module Tâches : CRUD complet, filtres, marquage fait/non fait.
+
+Module Formulaire : création et modification de tâches avec validation.
+
+Module Dashboard : affichage des tâches, filtres, boutons d’action.
+
+Module Statistiques : graphiques et compteurs (optionnel mais recommandé).
+
+Module Navigation : React Router pour passer d’une page à l’autre.
+
+5. Contraintes
+
+Respect des standards React et bonnes pratiques de codage.
+
+Code clair et lisible, commenté si nécessaire.
+
+Tests unitaires obligatoires et couverture minimale.
+
+Déploiement en ligne accessible pour les enseignants et évaluateurs.
+
+6. Livrables
+
+Code source complet (React + Tailwind).
+
+Tests unitaires/fonctionnels avec Jest + React Testing Library.
+
+Application déployée en ligne.
+
+README complet :
+
+Description du projet
+
+Instructions d’installation
+
+Lien de déploiement
+
+Captures d’écran
